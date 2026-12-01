@@ -4,6 +4,8 @@ dependencies:
   - google-api-python-client
   - google-auth
   - numpy
+  # Used locally
+  - paste
   # legacy
   - psycopg2
   # Ensure a bit of discipline
