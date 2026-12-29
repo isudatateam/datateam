@@ -21,7 +21,7 @@ EMAILTEXT = """
 Transforming Drainage Research Data
 Requested: %s UTC
 Website: https://www.drainagedata.org
-Contact: isudata@iastate.edu
+Contact: isudatateam@iastate.edu
 
 Please click here to download your spreadsheet file.
 
